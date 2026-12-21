@@ -1,0 +1,20 @@
+{
+  "name": "textworld_express",
+  "package": "textworld-express",
+  "version": "1.0.0",
+  "title": "مكتبة textworld_express للغة APL",
+  "description": "مكتبة textworld_express للغة APL. كلمات عربية للغة APL تلف حزمة textworld_express.",
+  "entry": "textworld_express_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textworld-express"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textworld_express"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textworld_express"
+}
