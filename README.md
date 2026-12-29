@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة textworld_express للغة APL
 
 مكتبة textworld_express للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `textworld_express`.
